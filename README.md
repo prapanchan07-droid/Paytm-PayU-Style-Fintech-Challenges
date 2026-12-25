@@ -5,5 +5,5 @@
 Run with: python FILENAME.py
 
 ## Baseline results (fill in yourself)
-- Score: __ / 10
-- Weak areas:
+- Score: 8 / 10
+- Weak areas: explaining data types; reasoning with "all" and "some" statements
